@@ -1,7 +1,7 @@
 {
   "version": "42.0",
-  "updated_at": "2026-12-04T00:00:25.293310+08:00",
-  "history_updated_at": "2026-12-04T00:00:01.576934+08:00",
+  "updated_at": "2026-12-04T12:53:58.519543+08:00",
+  "history_updated_at": "2026-12-04T12:53:35.144437+08:00",
   "n": 3546,
   "latest": "2026-11-30",
   "windows": {
@@ -235,10 +235,10 @@
     "2026-10: HTTP Error 403: Forbidden",
     "2026-09: HTTP Error 403: Forbidden",
     "2026-08: HTTP Error 403: Forbidden",
-    "2017-06: HTTP Error 403: Forbidden",
-    "2017-05: HTTP Error 403: Forbidden",
-    "2017-04: HTTP Error 403: Forbidden",
-    "2017-03: HTTP Error 403: Forbidden"
+    "2017-02: HTTP Error 403: Forbidden",
+    "2017-01: HTTP Error 403: Forbidden",
+    "2016-12: HTTP Error 403: Forbidden",
+    "2016-11: HTTP Error 403: Forbidden"
   ],
   "sync": {
     "ok": [],
