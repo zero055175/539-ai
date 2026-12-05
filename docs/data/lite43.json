@@ -1,7 +1,7 @@
 {
   "version": "43.0",
-  "updated_at": "2026-12-05T20:46:25.656343+08:00",
-  "history_updated_at": "2026-12-05T20:46:05.647435+08:00",
+  "updated_at": "2026-12-06T05:23:50.852182+08:00",
+  "history_updated_at": "2026-12-06T05:23:32.822511+08:00",
   "n": 3546,
   "latest": "2026-11-30",
   "windows": {
@@ -235,10 +235,10 @@
     "2026-10: HTTP Error 403: Forbidden",
     "2026-09: HTTP Error 403: Forbidden",
     "2026-08: HTTP Error 403: Forbidden",
-    "2016-06: HTTP Error 403: Forbidden",
-    "2016-05: HTTP Error 403: Forbidden",
-    "2016-04: HTTP Error 403: Forbidden",
-    "2016-03: HTTP Error 403: Forbidden"
+    "2016-02: HTTP Error 403: Forbidden",
+    "2016-01: HTTP Error 403: Forbidden",
+    "2015-12: HTTP Error 403: Forbidden",
+    "2015-11: HTTP Error 403: Forbidden"
   ],
   "sync": {
     "ok": [],
@@ -246,6 +246,7 @@
     "source": "原有月份 API；未獨立核對"
   },
   "missing_recent": [
+    "2026-12-05",
     "2026-12-04",
     "2026-12-03",
     "2026-12-02",
@@ -598,6 +599,7 @@
     "invalid": 0,
     "conflicts": [],
     "recent_missing": [
+      "2026-12-05",
       "2026-12-04",
       "2026-12-03",
       "2026-12-02",
