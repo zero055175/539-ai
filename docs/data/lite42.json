@@ -1,7 +1,7 @@
 {
   "version": "42.0",
-  "updated_at": "2026-12-05T05:33:37.331533+08:00",
-  "history_updated_at": "2026-12-05T05:33:18.476334+08:00",
+  "updated_at": "2026-12-05T20:46:25.656343+08:00",
+  "history_updated_at": "2026-12-05T20:46:05.647435+08:00",
   "n": 3546,
   "latest": "2026-11-30",
   "windows": {
@@ -235,10 +235,10 @@
     "2026-10: HTTP Error 403: Forbidden",
     "2026-09: HTTP Error 403: Forbidden",
     "2026-08: HTTP Error 403: Forbidden",
-    "2016-10: HTTP Error 403: Forbidden",
-    "2016-09: HTTP Error 403: Forbidden",
-    "2016-08: HTTP Error 403: Forbidden",
-    "2016-07: HTTP Error 403: Forbidden"
+    "2016-06: HTTP Error 403: Forbidden",
+    "2016-05: HTTP Error 403: Forbidden",
+    "2016-04: HTTP Error 403: Forbidden",
+    "2016-03: HTTP Error 403: Forbidden"
   ],
   "sync": {
     "ok": [],
@@ -251,7 +251,7 @@
     "2026-12-02",
     "2026-12-01"
   ],
-  "message": "至少需要10筆有效資料及前一預設開獎日資料",
+  "message": "非預設開獎日、已過研究截止或已有當日結果",
   "samples": [
     {
       "date": "2026-11-26",
