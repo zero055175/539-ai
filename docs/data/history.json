@@ -1,6 +1,6 @@
 {
   "version": "41.0",
-  "updated_at": "2026-12-13T03:05:08.246760+08:00",
+  "updated_at": "2026-12-13T13:19:20.063247+08:00",
   "rows": [
     {
       "d": "2007-01-01",
@@ -35710,10 +35710,10 @@
     "2026-10: HTTP Error 403: Forbidden",
     "2026-09: HTTP Error 403: Forbidden",
     "2026-08: HTTP Error 403: Forbidden",
-    "2012-02: HTTP Error 403: Forbidden",
-    "2012-01: HTTP Error 403: Forbidden",
-    "2011-12: HTTP Error 403: Forbidden",
-    "2011-11: HTTP Error 403: Forbidden"
+    "2011-10: HTTP Error 403: Forbidden",
+    "2011-09: HTTP Error 403: Forbidden",
+    "2011-08: HTTP Error 403: Forbidden",
+    "2011-07: HTTP Error 403: Forbidden"
   ],
   "secondary_status": "一致 48 期；其餘未核對",
   "year_cursor": 4,
@@ -35858,7 +35858,7 @@
     "2026-10",
     "2026-11"
   ],
-  "lite_cursor": 128,
+  "lite_cursor": 132,
   "lite_sync": {
     "ok": [],
     "attempted": 9,
